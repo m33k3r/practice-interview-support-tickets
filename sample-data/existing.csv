@@ -1,0 +1,5 @@
+id,subject,customer,priority,resolved
+1,Duplicate invoice,River Co,High,false
+2,Export request,Alder,Normal,false
+3,Login blocked,Otter,High,true
+4,Missing receipt,River Co,Normal,false

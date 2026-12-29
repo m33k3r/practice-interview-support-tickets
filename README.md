@@ -18,7 +18,7 @@ Return to **View sample data** at any time. No frontend work is required.
 
 Design a schema, load the [starting data](sample-data/existing.csv) and implement
 the contract below. You can seed from JSON or CSV. Use fictional records only.
-Return a JSON array matching the sample for `GET /api/tickets`.
+Use the sample fields and the sorting rules below for `GET /api/tickets`.
 Persist changes across reloads. Return 404 for missing IDs and 422 for invalid
 input with a JSON `error` message. A rejected write must leave data unchanged.
 

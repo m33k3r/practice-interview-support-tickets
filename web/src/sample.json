@@ -1,0 +1,6 @@
+[
+  {"id": 1, "subject": "Duplicate invoice", "customer": "River Co", "priority": "High", "resolved": false},
+  {"id": 2, "subject": "Export request", "customer": "Alder", "priority": "Normal", "resolved": false},
+  {"id": 3, "subject": "Login blocked", "customer": "Otter", "priority": "High", "resolved": true},
+  {"id": 4, "subject": "Missing receipt", "customer": "River Co", "priority": "Normal", "resolved": false}
+]
